@@ -1,6 +1,6 @@
 # :small_blue_diamond: Deformation cones SageMath :small_blue_diamond:
 
-This repository contains SageMath code to produce the deformation cone of a polytope based either in its Minkowski weights or its support function, and to construct the summands corresponding to the cone's rays.
+This repository contains [SageMath](https://www.sagemath.org/) code to produce the deformation cone of a polytope based either in its Minkowski weights or its support function, and to construct the summands corresponding to the cone's rays.
 The code was written using SageMath version 10.5.beta2 with Python 3.12.4
 
 ## Deformation cone
